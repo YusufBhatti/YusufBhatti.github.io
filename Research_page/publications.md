@@ -21,6 +21,9 @@ and highlighted papers.
     <strong>Bhatti, YA.,</strong> Regayre, L., Jia, H., Watson-Parris, D., Im, U., Schutgens, N., Nenes, A., van Diedenhoven, B., Zadelhoff, G., and Hasekamp, O. (2026).
     <a href="https://doi.org/10.21203/rs.3.rs-11566798/v1">
     Multi-satellite constraints reduce uncertainty in modeled aerosol forcing. </a> <em>npj Climate and Atmospheric Science</em> [in review].
+    <br>
+    <a href="/assets/papers/Bhatti2026_multisatellite_constraints_preprint.pdf">PDF</a> |
+    <a href="https://doi.org/10.21203/rs.3.rs-11566798/v1">Preprint record (DOI)</a>
   </li>
 
   <li>
@@ -84,6 +87,9 @@ and highlighted papers.
     Aerosol emission estimates through SPEXone/PACE data assimilation in ECHAM6.3-HAM2.3: implications for aerosol radiative forcing.
         </a>
     <em>Atmospheric Chemistry and Physics</em> [in review].
+    <br>
+    <a href="/assets/papers/Arifi2026_SPEXone_PACE_assimilation_preprint.pdf">PDF</a> |
+    <a href="https://doi.org/10.5194/egusphere-2026-5361">Preprint record (DOI)</a>
   </li>
 
   <li>
