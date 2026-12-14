@@ -7,6 +7,11 @@ main_nav: true
 
 <div class="research-list">
 
+<figure class="research-wordcloud">
+  <img src="/assets/Main_page/Research_word_cloud.svg" width="1536" height="1024" alt="Word cloud of terms from my research articles; the largest include aerosol, cloud, climate, PACE, DMS, uncertainty, model, satellite, radiative forcing and observations">
+  <figcaption>Word cloud created from text within research articles I have authored/co-authored.</figcaption>
+</figure>
+
 <p class="research-overview">
 My research quantifies and reduces uncertainty in how aerosols and clouds interact within the Earth's
 climate system. I combine large-scale climate model experiments, satellite observations, and machine
@@ -20,11 +25,6 @@ See my <a href="https://scholar.google.com/citations?user=G7Si4kEAAAAJ&hl=en">Go
 <a href="https://orcid.org/0000-0003-1254-9845">ORCID record</a> for the full citation record, or visit
 my <a href="/publications">Publications page</a> for the complete list.
 </p>
-
-<figure class="research-wordcloud">
-  <img src="/assets/Main_page/Research_word_cloud.svg" width="1536" height="1024" alt="Word cloud of terms from my research articles; the largest include aerosol, cloud, climate, PACE, DMS, uncertainty, model, satellite, radiative forcing and observations">
-  <figcaption>Word cloud created from text within research articles I have authored/co-authored.</figcaption>
-</figure>
 
 <h3>Research Interests</h3>
 <div class="interests-grid">
