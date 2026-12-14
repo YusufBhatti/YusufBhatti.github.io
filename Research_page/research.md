@@ -22,7 +22,7 @@ my <a href="/publications">Publications page</a> for the complete list.
 </p>
 
 <figure class="research-wordcloud">
-  <img src="/assets/Main_page/Research_word_cloud.png" width="3000" height="1865" alt="Word cloud of terms from my research articles; the largest include aerosol, climate models, effective radiative forcing, Southern Ocean, uncertainty, dimethyl sulfide and aerosol-cloud interactions">
+  <img src="/assets/Main_page/Research_word_cloud.svg" width="1536" height="1024" alt="Word cloud of terms from my research articles; the largest include aerosol, cloud, climate, PACE, DMS, uncertainty, model, satellite, radiative forcing and observations">
   <figcaption>Word cloud created from text within research articles I have authored/co-authored.</figcaption>
 </figure>
 
@@ -172,8 +172,6 @@ body {
   display: block;
   width: 100%;
   height: auto;
-  border: 1px solid #ddd;
-  border-radius: 8px;
 }
 
 .research-wordcloud figcaption {
