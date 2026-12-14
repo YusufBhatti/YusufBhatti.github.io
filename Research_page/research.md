@@ -21,6 +21,11 @@ See my <a href="https://scholar.google.com/citations?user=G7Si4kEAAAAJ&hl=en">Go
 my <a href="/publications">Publications page</a> for the complete list.
 </p>
 
+<figure class="research-wordcloud">
+  <img src="/assets/Main_page/Research_word_cloud.png" width="3000" height="1865" alt="Word cloud of terms from my research articles; the largest include aerosol, climate models, effective radiative forcing, Southern Ocean, uncertainty, dimethyl sulfide and aerosol-cloud interactions">
+  <figcaption>Word cloud created from text within research articles I have authored/co-authored.</figcaption>
+</figure>
+
 <h3>Research Interests</h3>
 <div class="interests-grid">
   <div class="interest-item">
@@ -156,6 +161,27 @@ body {
 .research-links a {
   color: #1a0dab;
   text-decoration: underline;
+}
+
+.research-wordcloud {
+  max-width: 800px;
+  margin: 0 auto 2em;
+}
+
+.research-wordcloud img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.research-wordcloud figcaption {
+  margin-top: 8px;
+  font-size: 0.9em;
+  line-height: 1.5;
+  text-align: center;
+  color: #555;
 }
 
 .interests-grid {
